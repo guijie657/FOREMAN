@@ -1,0 +1,5 @@
+# Install a CUDA-compatible PyTorch 2.5.1 and torchvision 0.20.1 build first.
+numpy>=1.24,<3
+opencv-python==4.10.0.84
+scipy>=1.10,<2
+ultralytics==8.4.9
